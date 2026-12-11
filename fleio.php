@@ -299,7 +299,8 @@ function fleio_ClientArea(array $params)
             __FUNCTION__,
             $params,
             $e->getMessage(),
-            $e->getTraceAsString()
+            $e->getTraceAsString(),
+            array($params['configoption1'], $params['password'], $params['serverpassword'], $params['serveraccesshash'])
         );
         // In an error condition, display an error page.
         return array(
@@ -328,7 +329,8 @@ function actionOverview($params, $request) {
             __FUNCTION__,
             $params,
             $e->getMessage(),
-            $e->getTraceAsString()
+            $e->getTraceAsString(),
+            array($params['configoption1'], $params['password'], $params['serverpassword'], $params['serveraccesshash'])
         );
         $client = False;
     };
