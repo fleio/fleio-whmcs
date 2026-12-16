@@ -1,3 +1,44 @@
+v3.4.4
+======
+
+https://github.com/fleio/fleio-whmcs/tree/3.4.4
+
+Release date: 2026-12-16
+
+### Added
+
+\-
+
+### Changed
+
+\-
+
+### Fixed
+
+* [fix] #137 Add credit form layout broken in Twenty-One theme
+
+### Unreleased
+
+\-
+
+### Deprecated
+
+\-
+
+### Removed
+
+\-
+
+### Security
+
+\-
+
+### Notes
+
+* Requires Fleio versions 2023.12 and higher
+* Retry mechanism for failed credit updates is idempotent starting with Fleio version 2026.08. More on that can be 
+  found in README.
+
 v3.4.3
 ======
 
